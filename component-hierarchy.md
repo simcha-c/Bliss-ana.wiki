@@ -1,1 +1,1 @@
-**Component Hierarchy**
+# Component Hierarchy
