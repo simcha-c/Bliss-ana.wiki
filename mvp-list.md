@@ -18,7 +18,7 @@
 ### 4. User Dashboard
 * Logged in user can access and edit their profile
 * Users have a dashboard that shows their tasks for teams and projects
-* Dash
+* Dash shows stats
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
