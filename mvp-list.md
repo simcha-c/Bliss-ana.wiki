@@ -1,7 +1,7 @@
 # MVP List
 
 ### 1. New account creation, login, and guest/demo login
-* Users can sign up, log in or loag out
+* Users can sign up, log in or log out
 * Users can use a demo login to experience the site
 * Users have to sign in to access any features
 * When signing up, user can create their Profile.
