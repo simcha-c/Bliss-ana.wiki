@@ -1,27 +1,50 @@
 # MVP List
 
-1. New account creation, login, and guest/demo login
+### 1. New account creation, login, and guest/demo login
+* Users can sign up, log in or loag out
+* Users can use a demo login to experience the site
+* Users have to sign in to access any features
+* When signing up, user can create their User-Profile.
 
-2. A production README (NB: check out the sample production README -- you'll write this later)
+### 2. A production README
 
-3. Hosting on Heroku
+### 3. Hosting on Heroku
 
-4. Feature 1
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
+### 4. User Profiles
+* Logged in user can upload their profile picture
+* Logged in user can access and edit their own profile
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 
-5. Feature 2
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
+### 5. Teams
+* Logged in users can create teams
+* Team members can edit team
+* Team members can invite more team members
+* A team can create many projects
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 
-6. Feature 3
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
+### 6. Projects
+* Team members can create projects
+* Project can be private to the creator
+* A project can have many tasks
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 
-7. Feature 4
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
+### 7. Tasks
+* Team members can create tasks
+* Each task can be assigned to a single team member
+* Tasks have due dates
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
+## Bonus Features:
+
+### 8. Calendar
+### 9. Comments on tasks
+### 10. Users can see team-members profile
+### 11. Users can communicate with other team members
