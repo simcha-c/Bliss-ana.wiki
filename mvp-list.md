@@ -4,7 +4,7 @@
 * Users can sign up, log in or log out
 * Users can use a demo login to experience the site
 * Users have to sign in to access any features
-* When signing up, user can create their Profile.
+* When signing up, users create their Profile
 
 
 ### 2. A production README
@@ -15,9 +15,10 @@
 * Get your app set-up on Heroku
 
 
-### 4. User Profiles
-* Logged in user can upload their profile picture
-* Logged in user can access and edit their own profile
+### 4. User Dashboard
+* Logged in user can access and edit their profile
+* Users have a dashboard that shows their tasks for teams and projects
+* Dash
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
