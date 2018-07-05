@@ -72,19 +72,19 @@
 
 ## `tasks`
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary_key          |
-| name        | string    | not null                       |
-| description | text      |                                |
-| due_date    | date      |                                |
-| assignee_id | integer   | foreign_key, indexed           |
-| creator_id  | integer   | not null, foreign_key, indexed |
-| completed   | boolean   | not null, default: false       |
-| completed_id| integer   |                                |
-| attachment  | string    | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| id             | integer   | not null, primary_key          |
+| name           | string    | not null                       |
+| description    | text      |                                |
+| due_date       | date      |                                |
+| assignee_id    | integer   | foreign_key, indexed           |
+| creator_id     | integer   | not null, foreign_key, indexed |
+| completed      | boolean   | not null, default: false       |
+| completed_by_id| integer   |                                |
+| attachment     | string    | not null                       |
+| created_at     | datetime  | not null                       |
+| updated_at     | datetime  | not null                       |
 
 ## `column_tasks`
 
