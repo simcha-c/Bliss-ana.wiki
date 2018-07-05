@@ -1,5 +1,6 @@
 # Sample State
 
+```
 {
   entities: {
     teams: {
@@ -97,3 +98,4 @@
       }
   }
 }
+```
