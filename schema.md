@@ -8,6 +8,9 @@
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
+| role            | string    |                           |
+| department      | string    |                           |
+| about_me        | text      |                           |
 | img_url         | string    | default image?            |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
@@ -18,10 +21,11 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | name        | string    | not null/default?     |
+| lead_id     | integer   | not null, foreign_key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-## `team/user joint table`
+## `team_memberships`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -40,7 +44,7 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-## `projects/team joint table`
+## `team_projects`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -57,7 +61,7 @@
 | id          | integer   | not null, primary_key          |
 | name        | string    | not null/default?              |
 
-## `columns/projects joint table`
+## `project_columns`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -71,16 +75,18 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary_key          |
-| title       | string    | not null                       |
+| name        | string    | not null                       |
 | description | text      |                                |
 | due_date    | date      |                                |
 | assignee_id | integer   | foreign_key, indexed           |
 | creator_id  | integer   | not null, foreign_key, indexed |
+| completed   | boolean   | not null, default: false       |
+| completed_id| integer   |                                |
 | attachment  | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-## `task/column joint table`
+## `column_tasks`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -99,7 +105,7 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-## `tag/task joint table`
+## `task_tags`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
