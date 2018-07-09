@@ -64,8 +64,8 @@
 | due_date       | date      |                                |
 | assignee_id    | integer   | foreign_key, indexed           |
 | creator_id     | integer   | not null, foreign_key, indexed |
-| completed      | boolean   | not null, default: false       |
-| completer_id   | integer   |                                |
+| completed_date | datetime  |                                | if have date, task is complete.
+| completer_id   | integer   |                                | if have completer, task is complete.
 | image_url      | string    | not null                       |
 | created_at     | datetime  | not null                       |
 | updated_at     | datetime  | not null                       |
