@@ -25,7 +25,6 @@
         id: 1,
         name: 'Team Vacation',
         description: 'Let us all go on a trip together!',
-        teamIds: [1,2],
         columnIds: [7,8,9,12],
         created_at: '03/14/2018',
         last_updated: '06/17/2018'
@@ -34,7 +33,6 @@
         id: 2,
         name: 'Team Stay-cation',
         description: 'We are staying home and sleeping',
-        teamIds: [12,16],
         columnIds: [6,13,19],
         created_at: '03/14/2018',
         last_updated: '06/17/2018'
@@ -85,14 +83,12 @@
       2: {
         id: 2,
         name: 'Post-Summer Vacation',
-        color: '#800000',
-        taskIds: [50]
+        color: '#800000'
       },
       5: {
         id: 5,
         name: 'New Orleans',
-        color: '#F8B5A6',
-        taskIds: [50, 94]
+        color: '#F8B5A6'
       }
   }
 }
