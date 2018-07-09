@@ -1,4 +1,4 @@
-Welcome to the Affluence wiki!
+Welcome to the Bliss-ana wiki!
 
 [Check out Affluence Live!](link)     `-> link not inputted`
 
