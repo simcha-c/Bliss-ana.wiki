@@ -8,7 +8,6 @@
 ## API Endpoints
 
 ### users
-- GET => /api/users/ -returns info for all users
 - GET => /api/users/:id/ -returns info for a user
 - POST => /api/users/ -sign up
 
@@ -17,33 +16,27 @@
 - DELETE => /api/session/ -log out
 
 ### teams
-- GET => /api/teams -all teams a user is a part of
 - GET => /api/teams/:id -certain team
 - PATCH => /api/teams/:id -update team
 - POST => /api/teams -create team
-- DELETE => /api/teams/:id -delete team
 
 ### projects
-- GET  => /api/projects -gets all projects for a team
 - POST => /api/projects -creates project for a team
 - PATCH => /api/projects/:project_id -updates project
 - DELETE => /api/projects/:project_id -deletes a project
 
 ### columns
-- GET  => /api/projects/:project_id/columns/ -gets all columns on a project
 - POST => /api/projects/:project_id/columns/ -creates a column on a project
 - PATCH => /api/projects/:project_id/columns/:column_id/ -updates a column on a project
 - DELETE => /api/projects/:project_id/columns/:column_id/ -deletes a column on a project
 
+
 ### tasks
-- GET => /api/tasks -gets all the tasks for a column
 - GET => /api/tasks/:id -gets a certain task
 - POST => /api/tasks -create new task on a column
 - PATCH => /api/tasks/:id -edit task on column
+- DELETE => /api/tasks/:id -delete task from column
 
-### tags
-- POST => api/tags -create new tag
-- DELETE => api/tags/:tag_id -update tag
 
 ## Front-end Routes
 
