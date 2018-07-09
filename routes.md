@@ -27,19 +27,19 @@
 - GET  => /api/projects -gets all projects for a team
 - POST => /api/projects -creates project for a team
 - PATCH => /api/projects/:project_id -updates project
-- DELETE => /api/projects/:project_id/ -deletes a project
+- DELETE => /api/projects/:project_id -deletes a project
 
 ### columns
-- GET  => /api/:project_id/columns/ -gets all columns on a project
-- POST => /api/:project_id/columns/ -creates a column on a project
-- PATCH => /api/:column_id/ -updates a column on a project
-- DELETE => /api/:column_id/ -deletes a column on a project
+- GET  => /api/projects/:project_id/columns/ -gets all columns on a project
+- POST => /api/projects/:project_id/columns/ -creates a column on a project
+- PATCH => /api/projects/:project_id/columns/:column_id/ -updates a column on a project
+- DELETE => /api/projects/:project_id/columns/:column_id/ -deletes a column on a project
 
 ### tasks
-- GET => /api/:column_id/tasks -gets all the tasks for a column
-- GET => /api/:column_id/tasks/:id -gets a certain task
-- POST => /api/:column_id/tasks -create new task on a column
-- PATCH => /api/:column_id/tasks/:id -edit task on column
+- GET => /api/tasks -gets all the tasks for a column
+- GET => /api/tasks/:id -gets a certain task
+- POST => /api/tasks -create new task on a column
+- PATCH => /api/tasks/:id -edit task on column
 
 ### tags
 - POST => api/tags -create new tag
