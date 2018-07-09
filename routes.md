@@ -37,7 +37,7 @@
 
 ### tasks
 - GET => /api/:column_id/tasks -gets all the tasks for a column
-- GET => /api/:column_id/tasks/:id -gets a certain task (this will be a modal on projects page, so should it be nested more?)
+- GET => /api/:column_id/tasks/:id -gets a certain task
 - POST => /api/:column_id/tasks -create new task on a column
 - PATCH => /api/:column_id/tasks/id -edit task on column
 
