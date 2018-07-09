@@ -11,7 +11,7 @@
 * Write the production README
 
 
-### 3. Hosting on Heroku(0.5 days)
+### 3. Hosting on Heroku (0.5 days)
 * Get your app set-up on Heroku
 
 
