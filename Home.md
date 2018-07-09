@@ -1,6 +1,6 @@
 Welcome to the Bliss-ana wiki!
 
-[Check out Affluence Live!](link)     `-> link not inputted`
+[Check out Bliss-ana Live!](link)     `-> link not inputted yet`
 
 + [MVP list](mvp-list)
 + [Schema](schema)
