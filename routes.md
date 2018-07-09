@@ -24,10 +24,10 @@
 - DELETE => /api/teams/:id -delete team
 
 ### projects
-- GET  => /api/:team_id/projects -gets all projects for a team
-- POST => /api/:team_id/projects -creates project for a team
-- PATCH => /api/:project_id -updates project
-- DELETE => /api/:project_id/ -deletes a project
+- GET  => /api/projects -gets all projects for a team
+- POST => /api/projects -creates project for a team
+- PATCH => /api/projects/:project_id -updates project
+- DELETE => /api/projects/:project_id/ -deletes a project
 
 ### columns
 - GET  => /api/:project_id/columns/ -gets all columns on a project
@@ -37,12 +37,12 @@
 
 ### tasks
 - GET => /api/:column_id/tasks -gets all the tasks for a column
-- GET => /api/tasks/:id -gets a certain task (this will be a modal on projects page, so should it be nested more?)
+- GET => /api/:column_id/tasks/:id -gets a certain task (this will be a modal on projects page, so should it be nested more?)
 - POST => /api/:column_id/tasks -create new task on a column
 - PATCH => /api/:column_id/tasks/id -edit task on column
 
 ### tags
-- POST => api/projects/:project_id/tags -create new tag
+- POST => api/tags -create new tag
 - DELETE => api/tags/:tag_id -update tag
 
 ## Front-end Routes
