@@ -69,24 +69,3 @@
 | image_url      | string    | not null                       |
 | created_at     | datetime  | not null                       |
 | updated_at     | datetime  | not null                       |
-
-## `tags`
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary_key |
-| name        | string    | not null              |
-| color       | string    | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-
-## `task_tags`
-
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary_key          |
-| tag_id      | integer   | not null, foreign_key, indexed |
-| task_id     | integer   | not null, foreign_key, indexed |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-- each record is unique
