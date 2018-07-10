@@ -1,26 +1,26 @@
 # MVP List
 
-### 1. New account creation, login, and guest/demo login (2 days)
+### 1. New account creation, login, and guest/demo login (July 10 - July 11)
 * Users can sign up, log in or log out
 * Users can use a demo login to experience the site
 * Users have to sign in to access any features
 * When signing up, users create their Profile
 
 
-### 2. A production README (0.5 days)
+### 2. A production README (July 12)
 * Write the production README
 
 
-### 3. Hosting on Heroku (0.5 days)
+### 3. Hosting on Heroku (July 12)
 * Get your app set-up on Heroku
 
 
-### 4. User Dashboard (2 days)
+### 4. User Dashboard (July 19 - July 20)
 * Logged in user can access and edit their profile
 * Users have a dashboard that shows their tasks for teams and projects
 
 
-### 5. Teams (1 days)
+### 5. Teams (July 13)
 * Logged in user can create teams
 * Team member can edit team
 * Team member can invite more team members
@@ -30,7 +30,7 @@
 * Adequate and appropriate seeds to demonstrate the feature
 
 
-### 6. Projects (2 days)
+### 6. Projects (July 15 - July 16)
 * Team member can create projects
 * Project can be seen by team members
 * A project has many columns
@@ -39,7 +39,7 @@
 * Adequate and appropriate seeds to demonstrate the feature
 
 
-### 7. Tasks (2 day)
+### 7. Tasks (July 17 - July 18)
 * Team members can create tasks
 * Tasks belong to columns
 * Each task can be assigned to a single team member
