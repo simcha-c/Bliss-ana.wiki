@@ -11,7 +11,7 @@
 * Write the production README
 
 
-### 3. Hosting on Heroku (July 12)
+### 3. Hosting on Heroku (July 11)
 * Get your app set-up on Heroku
 
 
