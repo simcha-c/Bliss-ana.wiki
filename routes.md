@@ -27,8 +27,8 @@
 
 ### columns
 - POST => /api/projects/:project_id/columns/ -creates a column on a project
-- PATCH => /api/projects/:project_id/columns/:column_id/ -updates a column on a project
-- DELETE => /api/projects/:project_id/columns/:column_id/ -deletes a column on a project
+- PATCH => /api/:column_id/ -updates a column on a project
+- DELETE => /api/:column_id/ -deletes a column on a project
 
 
 ### tasks
