@@ -17,8 +17,12 @@
 
 ### teams
 - GET => /api/teams/:id -certain team
-- PATCH => /api/teams/:id -update team
 - POST => /api/teams -create team
+- PATCH => /api/teams/:id -update team
+
+### team_memberships
+- POST => /api/team_memberships -add user to team
+- DELETE => /api/team_memberships/:id -delete user to a team
 
 ### projects
 - POST => /api/projects -creates project for a team
