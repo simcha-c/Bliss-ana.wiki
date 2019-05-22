@@ -1,6 +1,6 @@
 Welcome to the Bliss-ana wiki!
 
-[Check out Bliss-ana Live!](link)     `-> link not inputted yet`
+[Check out Bliss-ana Live!](https://bliss-ana.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
